@@ -4,8 +4,9 @@ The named places and the cities of **Guinea-Bissau** (GW), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 2,236 places in 1 part(s) of this repository
-- 1,077 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 2,237 places in 1 part(s) of this repository
+- 1,078 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 46 transport stops and 4 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,14 +16,14 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **3 cities**, **39 towns** and 1,035 smaller settlements, 1,077 rows in all:
+The cities and towns this repository names — **3 cities**, **39 towns** and 1,036 smaller settlements, 1,078 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
 | Bafatá | city | 12.1723 | -14.6555 |
 | Bissau | city | 11.8613 | -15.5831 |
 | Gabu | city | 12.2820 | -14.2261 |
-| Bambadinca | town | 12.0235 | -14.8605 |
+| Bambadinca | town | 12.0235 | -14.8606 |
 | Bigene | town | 12.4393 | -15.5354 |
 | Bijine | town | 12.1030 | -14.6869 |
 | Binar | town | 12.0947 | -15.6233 |

@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "GW",
+  "name": "Guinea-Bissau"
+ },
+ "at": "2026-12-22T09:31:17Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 46,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 46,
+   "bytes": 4032,
+   "south": 11.1315,
+   "north": 12.4794
+  }
+ ],
+ "bytes": 4032,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 4,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 4,
+    "bytes": 483
+   }
+  ],
+  "bytes": 483,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
